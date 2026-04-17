@@ -98,7 +98,7 @@ body {
         /* Градієнт для читабельності тексту */
         linear-gradient(rgba(11, 15, 25, 0.7), rgba(11, 15, 25, 0.95)),
         /* ТУТ ВСТАВЛЯЙ СВОЮ КАРТИНКУ. Зараз стоїть тестова з інтернету для перевірки */
-        url('img/Hero/Hero-img.png');
+        url('../images/hero/hero-img.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -473,4 +473,64 @@ footer {
 
 @media (max-width: 768px) {
     .nav-links { display: none; }
+}
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.burger span {
+    width: 26px;
+    height: 3px;
+    background: var(--text-main);
+    border-radius: 3px;
+}
+
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        background: rgba(11, 15, 25, 0.98);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-links.mobile-active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .pricing-table,
+    .cases-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
 }
