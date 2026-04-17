@@ -1,0 +1,68 @@
+:root {
+    --bg-main: #08101d;
+    --bg-secondary: #0f1a2d;
+    --surface: rgba(11, 18, 31, 0.78);
+    --card-edge: rgba(148, 163, 184, 0.12);
+    --neon-blue: #12b5ff;
+    --neon-purple: #9d4dff;
+    --neon-green: #2cff72;
+    --text-main: #f3f7fb;
+    --text-muted: #9aa8be;
+    --shadow-blue: 0 22px 60px rgba(18, 181, 255, 0.14);
+    --radius-lg: 28px;
+    --radius-md: 18px;
+    --radius-sm: 12px;
+    --font-stack: "Inter", "Segoe UI", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-stack);
+    background:
+        radial-gradient(circle at top, rgba(18, 181, 255, 0.09), transparent 34%),
+        radial-gradient(circle at 80% 10%, rgba(157, 77, 255, 0.1), transparent 28%),
+        var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.4), transparent 72%);
+    opacity: 0.3;
+    z-index: -1;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}

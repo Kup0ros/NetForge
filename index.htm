@@ -3,42 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NetForge | Налаштування ПК та Ігрових Серверів</title>
+    <title>NetForge | Налаштування ПК та ігрових серверів</title>
     <link rel="stylesheet" href="assets/styles/style.css">
 </head>
 <body>
+    <!-- Site Navigation -->
+    <nav class="navbar">
+        <a href="#top" class="logo">Net<span>Forge</span></a>
 
-<nav class="navbar">
-    <div class="logo">Net<span>Forge</span></div>
+        <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="navMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <button class="burger" id="burger" aria-label="Відкрити меню">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
+        <ul class="nav-links" id="navMenu">
+            <li><a href="#expertise">Експертиза</a></li>
+            <li><a href="#process">Як ми працюємо</a></li>
+            <li><a href="#pricing">Тарифи</a></li>
+            <li><a href="#cases">Кейси</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact" class="btn-outline">Замовити</a></li>
+        </ul>
+    </nav>
 
-    <ul class="nav-links" id="navMenu">
-        <li><a href="#expertise">Експертиза</a></li>
-        <li><a href="#pricing">Тарифи</a></li>
-        <li><a href="#cases">Кейси</a></li>
-        <li><a href="#contact" class="btn-outline">Замовити</a></li>
-    </ul>
-</nav>
+    <!-- Hero -->
+    <header class="hero" id="top">
+        <div class="hero-shell container">
+            <div class="hero-copy">
+                <div class="hero-statuses">
+                    <span class="status-chip">Ping 12ms</span>
+                    <span class="status-chip">Uptime 99.9%</span>
+                    <span class="status-chip">Build Ready 24/7</span>
+                </div>
 
-    <header class="hero">
-        <div class="hero-content">
-            <h1>Максимальний FPS.<br>Нульовий Ping.</h1>
-            <p>Професійна збірка ПК, діагностика заліза та налаштування виділених серверів для мультиплеєра без затримок.</p>
-            <a href="#contact" class="btn-neon">Отримати консультацію</a>
+                <div class="hero-content">
+                    <p class="eyebrow">NetForge / gaming systems & server ops</p>
+                    <h1>Максимальний FPS.<br>Стабільний сервер.<br>Жодного хаосу в залізі.</h1>
+                    <p class="hero-text">Професійна збірка ПК, діагностика заліза та налаштування виділених серверів для мультиплеєра без фризів, втрат пакетів і зайвого клопоту.</p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn-neon">Отримати консультацію</a>
+                        <a href="#cases" class="btn-secondary">Дивитися кейси</a>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="hero-panel reveal">
+                <div class="panel-card">
+                    <p class="panel-label">Live stack</p>
+                    <h2>Server room feel</h2>
+                    <ul class="panel-list">
+                        <li>DDNS, port forwarding та швидка перевірка мережі</li>
+                        <li>Тест CPU, GPU, SSD/HDD і точковий апгрейд</li>
+                        <li>Резервні копії, uptime-моніторинг і запуск під ключ</li>
+                    </ul>
+                    <div class="panel-metrics">
+                        <div>
+                            <span class="metric-value">48h</span>
+                            <span class="metric-label">середній запуск</span>
+                        </div>
+                        <div>
+                            <span class="metric-value">24/7</span>
+                            <span class="metric-label">моніторинг</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
         </div>
     </header>
 
+    <main>
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+        <div class="container trust-grid">
+            <article class="trust-card reveal">
+                <span class="trust-number">50+</span>
+                <p>конфігурацій ПК і серверів зібрано та налаштовано</p>
+            </article>
+            <article class="trust-card reveal">
+                <span class="trust-number">99.9%</span>
+                <p>цільовий uptime для ігрових і домашніх серверів</p>
+            </article>
+            <article class="trust-card reveal">
+                <span class="trust-number">15-30ms</span>
+                <p>типовий коридор ping після мережевої оптимізації</p>
+            </article>
+            <article class="trust-card reveal">
+                <span class="trust-number">1 чат</span>
+                <p>усі апдейти, консультація й супровід без зайвої бюрократії</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Expertise -->
+    <section id="expertise" class="section dark-bg">
+        <div class="container">
+            <p class="section-kicker">Що закриваємо</p>
+            <h2 class="section-title">Технічні можливості</h2>
+            <p class="section-subtitle">Від домашньої збірки до виділеного сервера: беремо на себе діагностику, мережу, стабільність і фінальний запуск.</p>
+
+            <div class="tech-grid">
+                <div class="tech-card reveal">
+                    <div class="icon">⚙️</div>
+                    <h3>Сервери під ключ</h3>
+                    <p>Розгортання та адміністрування локальних серверів для Terraria, Valheim та інших ігор.</p>
+                </div>
+
+                <div class="tech-card reveal">
+                    <div class="icon">🌐</div>
+                    <h3>Мережеві рішення</h3>
+                    <p>DDNS, статичні маршрути та port forwarding для стабільного з'єднання без танців з бубном.</p>
+                </div>
+
+                <div class="tech-card reveal">
+                    <div class="icon">💽</div>
+                    <h3>Діагностика заліза</h3>
+                    <p>Перевірка SSD/HDD, тест CPU/GPU та виявлення причин перегріву, лагів і втрати продуктивності.</p>
+                </div>
+
+                <div class="tech-card reveal">
+                    <div class="icon">🧪</div>
+                    <h3>Тестові середовища</h3>
+                    <p>Налаштування VirtualBox, окремих профілів та безпечних стендів для експериментів і перевірок.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section">
+        <div class="container">
+            <p class="section-kicker">Прозорий процес</p>
+            <h2 class="section-title">Як ми працюємо</h2>
+            <p class="section-subtitle">Простий цикл без бюрократії: ти описуєш задачу, ми швидко діагностуємо, погоджуємо рішення й доводимо все до стабільного результату.</p>
+
+            <div class="process-grid">
+                <article class="process-card reveal">
+                    <span class="process-step">01</span>
+                    <h3>Бриф і діагностика</h3>
+                    <p>Збираємо симптоми, характеристики ПК або сервера, дивимось вузькі місця і формуємо план дій.</p>
+                </article>
+
+                <article class="process-card reveal">
+                    <span class="process-step">02</span>
+                    <h3>Налаштування та збірка</h3>
+                    <p>Оптимізуємо ОС, мережу, BIOS, ігровий сервер або конфігурацію збірки під потрібний сценарій.</p>
+                </article>
+
+                <article class="process-card reveal">
+                    <span class="process-step">03</span>
+                    <h3>Тест і супровід</h3>
+                    <p>Перевіряємо стабільність, uptime, температуру й залишаємо зрозумілий маршрут для подальшої підтримки.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
     <section id="pricing" class="section dark-bg">
         <div class="container">
+            <p class="section-kicker">Готові пакети</p>
             <h2 class="section-title">Вартість послуг</h2>
+            <p class="section-subtitle">Для швидкого старту зібрали базові сценарії: від профілактики ПК до повного серверного сетапу з оптимізацією мережі.</p>
+
             <div class="pricing-table">
-                
-                <div class="price-card">
+                <article class="price-card reveal">
                     <h3>Базове ТО ПК</h3>
                     <div class="price">від 500 ₴</div>
                     <ul>
@@ -48,135 +178,279 @@
                         <li>Встановлення ОС</li>
                         <li>Гарантія 6 місяців</li>
                     </ul>
-                </div>
+                </article>
 
-                <div class="price-card">
+                <article class="price-card reveal">
                     <h3>Monthly Care Pack</h3>
                     <div class="price">850 ₴ / міс.</div>
                     <ul>
                         <li>Цілодобовий моніторинг аптайму сервера</li>
                         <li>Автоматичні бекапи світів кожні 12 годин</li>
                         <li>Пріоритетна підтримка</li>
-                        <li>Знижка 15% на будь-яку збірку ігрового ПК</li>
+                        <li>Знижка 15% на будь-яку збірку чи ремонт ПК</li>
                     </ul>
-                </div>
+                </article>
 
-                <div class="price-card highlight-green">
+                <article class="price-card highlight-green reveal">
                     <div class="badge badge-green">Кращий вибір</div>
                     <h3>All-in-One Setup</h3>
-                    <div class="price"><span class="old-price">2500 ₴</span> 1999 ₴</div>
+                    <div class="price"><span class="old-price">2500 ₴</span>1999 ₴</div>
                     <ul>
                         <li>Включає Game Server Pro</li>
-                        <li>+ Додаткові 50 слотів</li>
-                        <li>+ Оптимізація мережі та Ping</li>
-                        <li>+ Подарунок: кастомний худак 30 мб.</li>
-                        <li>+ 1 місяць тех підтримки</li>
+                        <li>Додаткові 50 слотів або моди</li>
+                        <li>Оптимізація мережі та Ping</li>
+                        <li>Резервне копіювання кожні 12 годин</li>
+                        <li>1 місяць технічної підтримки</li>
                     </ul>
-                </div>
+                </article>
 
-                <div class="price-card highlight-purple">
+                <article class="price-card highlight-purple reveal">
                     <div class="badge badge-purple">Популярне</div>
                     <h3>Game Server Pro</h3>
                     <div class="price">від 1200 ₴</div>
                     <ul>
                         <li>Повне налаштування ігрового сервера</li>
-                        <li>Налаштування DDNS та портів</li>
+                        <li>DDNS, порти та зовнішній доступ</li>
                         <li>Встановлення базових модів</li>
                         <li>Техпідтримка протягом місяця</li>
                     </ul>
-                </div>
-
+                </article>
             </div>
         </div>
     </section>
 
+    <!-- Cases -->
     <section id="cases" class="section">
         <div class="container">
+            <p class="section-kicker">Реальні історії</p>
             <h2 class="section-title">Наші кейси</h2>
-            <p class="section-subtitle">Реальні приклади виконаних робіт: від ідеального кабель-менеджменту до налаштування серверів з нульовим пінгом.</p>
-            
+            <p class="section-subtitle">Тут не просто картинки. Кожна картка показує реальну задачу, що було до втручання, і який ефект дали збірка, оптимізація чи переналаштування мережі.</p>
+
             <div class="cases-grid">
-                <div class="case-card">
-                    <div class="case-image" style="background-image: url('assets/images/cases/pc-assembly.png');">
+                <article class="case-card reveal">
+                    <div class="case-image" style="background-image: url('assets/images/cases/custom-pc-build.webp');">
                         <div class="case-overlay">
-                            <span>Дивитись деталі</span>
+                            <span>Результат під ключ</span>
                         </div>
                     </div>
                     <div class="case-info">
-                        <h3>Custom PC Build</h3>
-                        <p>Повна збірка, прихований кабель-менеджмент та налаштування RGB синхронізації.</p>
-                        <div class="case-tag">Збірка ПК</div>
+                        <div class="case-topline">
+                            <h3>Custom PC Build</h3>
+                            <span class="case-tag">Збірка ПК</span>
+                        </div>
+                        <p>Повна збірка, прихований кабель-менеджмент і тонке налаштування охолодження та RGB-профілів.</p>
+                        <div class="case-story">
+                            <span class="case-label">Було</span>
+                            <p>Розрізнені комплектуючі, хаотичний airflow і шум під навантаженням.</p>
+                        </div>
+                        <div class="case-story success">
+                            <span class="case-label">Стало</span>
+                            <p>Чистий cable management, нижчі температури й акуратний шоукейсовий вигляд системи.</p>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="case-card">
-                    <div class="case-image" style="background-image: url('assets/images/cases/pc-assembly.png');">
+                <article class="case-card reveal">
+                    <div class="case-image" style="background-image: url('assets/images/cases/dedicated-server.webp');">
                         <div class="case-overlay">
-                            <span>Дивитись деталі</span>
+                            <span>Результат під ключ</span>
                         </div>
                     </div>
                     <div class="case-info">
-                        <h3>Dedicated Server</h3>
-                        <p>Налаштування стабільного хостингу на 10 гравців з аптаймом 99.9% та захистом від DDoS.</p>
-                        <div class="case-tag">Сервери</div>
+                        <div class="case-topline">
+                            <h3>Dedicated Server</h3>
+                            <span class="case-tag">Сервери</span>
+                        </div>
+                        <p>Стабільний хостинг на 10 гравців з uptime 99.9% та захистом від випадкових відключень.</p>
+                        <div class="case-story">
+                            <span class="case-label">Було</span>
+                            <p>Сесії обривались, друзі не могли підключитися без ручних налаштувань щоразу.</p>
+                        </div>
+                        <div class="case-story success">
+                            <span class="case-label">Стало</span>
+                            <p>DDNS, відкриті порти, автозапуск і моніторинг сервера з передбачуваною стабільністю.</p>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="case-card">
-                    <div class="case-image" style="background-image: url('assets/images/cases/pc-assembly.png');">
+                <article class="case-card reveal">
+                    <div class="case-image" style="background-image: url('assets/images/cases/optimization-ping.webp');">
                         <div class="case-overlay">
-                            <span>Дивитись деталі</span>
+                            <span>Результат під ключ</span>
                         </div>
                     </div>
                     <div class="case-info">
-                        <h3>Оптимізація Ping</h3>
-                        <p>Налаштування статичної маршрутизації та прокидання портів для стабільної гри.</p>
-                        <div class="case-tag">Мережа</div>
+                        <div class="case-topline">
+                            <h3>Оптимізація Ping</h3>
+                            <span class="case-tag">Мережа</span>
+                        </div>
+                        <p>Точкове налаштування маршрутизації, QoS та пробросу портів для стабільної гри ввечері.</p>
+                        <div class="case-story">
+                            <span class="case-label">Було</span>
+                            <p>Стрибки пінгу до 90ms, packet loss і нестабільність під час рейдів та коопу.</p>
+                        </div>
+                        <div class="case-story success">
+                            <span class="case-label">Стало</span>
+                            <p>Рівний канал, менше втрат пакетів і відчутно плавніша гра без випадкових фризів.</p>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="case-card">
-                    <div class="case-image" style="background-image: url('assets/images/cases/pc-assembly.png');">
+                <article class="case-card reveal">
+                    <div class="case-image" style="background-image: url('assets/images/cases/system-restore.webp');">
                         <div class="case-overlay">
-                            <span>Дивитись деталі</span>
+                            <span>Результат під ключ</span>
                         </div>
                     </div>
                     <div class="case-info">
-                        <h3>Відновлення системи</h3>
+                        <div class="case-topline">
+                            <h3>Відновлення системи</h3>
+                            <span class="case-tag">Діагностика</span>
+                        </div>
                         <p>Діагностика битих секторів HDD та перенесення системи на швидкий NVMe накопичувач.</p>
-                        <div class="case-tag">Діагностика</div>
+                        <div class="case-story">
+                            <span class="case-label">Було</span>
+                            <p>Повільний запуск, зависання системи й постійний ризик втрати даних.</p>
+                        </div>
+                        <div class="case-story success">
+                            <span class="case-label">Стало</span>
+                            <p>Швидкий boot, стабільна робота Windows і чіткий план подальшого оновлення системи.</p>
+                        </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
+    <!-- FAQ -->
+    <section id="faq" class="section dark-bg">
+        <div class="container faq-layout">
+            <div class="faq-copy">
+                <p class="section-kicker">Часті питання</p>
+                <h2 class="section-title left">FAQ</h2>
+                <p class="section-subtitle left">Зібрали короткі відповіді на те, що найчастіше запитують перед стартом робіт. Якщо твій кейс нестандартний, просто опиши його у формі нижче.</p>
+            </div>
+
+            <div class="faq-list">
+                <article class="faq-item reveal">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Скільки часу займає запуск сервера?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Базовий запуск займає від кількох годин до 1-2 днів, залежно від гри, кількості модів і стану мережі.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item reveal">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Чи можна звернутися тільки за діагностикою?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Так. Можемо почати з короткої діагностики ПК, дисків, температур або мережі, а вже потім вирішити, чи потрібен повний пакет.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item reveal">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Працюєте лише з ігровими серверами?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Основний фокус саме там, але домашні NAS, тестові стенди, віртуалки та системна оптимізація теж входять у наш стек.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item reveal">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Що потрібно від мене для старту?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Опис проблеми, конфігурація ПК або сервера, бажаний результат і контакт у Telegram для швидкого уточнення деталей.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
     <section id="contact" class="section">
         <div class="container contact-container">
             <div class="contact-text">
+                <p class="section-kicker">Швидкий старт</p>
                 <h2>Готові до апгрейду?</h2>
-                <p>Залиште заявку, і ми зв'яжемося з вами у Telegram для уточнення технічних деталей вашої системи.</p>
+                <p>Залиш заявку, і ми зв'яжемося з тобою в Telegram, щоб швидко зібрати вимоги, погодити стек і сказати, який результат реально отримати.</p>
+                <div class="contact-points">
+                    <div class="contact-point">
+                        <span>01</span>
+                        <p>Швидко уточнюємо деталі без довгих форм.</p>
+                    </div>
+                    <div class="contact-point">
+                        <span>02</span>
+                        <p>Даємо чіткий план і приблизний термін.</p>
+                    </div>
+                    <div class="contact-point">
+                        <span>03</span>
+                        <p>Після запуску не зникаємо, а супроводжуємо.</p>
+                    </div>
+                </div>
             </div>
-            <form class="contact-form">
-                <input type="text" placeholder="Ваше ім'я або Нікнейм" required>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Ваше ім'я або нікнейм" required>
                 <input type="text" placeholder="@ваш_telegram" required>
                 <select required>
                     <option value="" disabled selected>Оберіть тип послуги</option>
-                    <option value="pc-build">Збірка / Обслуговування ПК</option>
+                    <option value="pc-build">Збірка / обслуговування ПК</option>
                     <option value="server">Налаштування ігрового сервера</option>
-                    <option value="network">Проблеми з мережею / Портами</option>
+                    <option value="network">Проблеми з мережею / портами</option>
                     <option value="other">Інше (діагностика)</option>
                 </select>
-                <textarea rows="4" placeholder="Коротко опишіть проблему (наприклад: 'потрібен сервер для Terraria на 5 слотів')"></textarea>
+                <textarea rows="4" placeholder="Коротко опишіть проблему (наприклад: потрібен сервер для Terraria на 5 слотів)"></textarea>
                 <button type="submit" class="btn-neon full-width">Відправити запит</button>
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
             </form>
         </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 NetForge. Створено для геймерів та ентузіастів.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="logo footer-logo">Net<span>Forge</span></div>
+                <p class="footer-text">Системи, сервери й оптимізація для тих, хто хоче стабільний результат, а не нескінченне налаштування вручну.</p>
+            </div>
+
+            <div>
+                <h3>Навігація</h3>
+                <ul class="footer-links">
+                    <li><a href="#expertise">Експертиза</a></li>
+                    <li><a href="#pricing">Тарифи</a></li>
+                    <li><a href="#cases">Кейси</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Контакт</h3>
+                <ul class="footer-links">
+                    <li><a href="#contact">Залишити заявку</a></li>
+                    <li><a href="#top">Повернутись нагору</a></li>
+                    <li><span>Telegram після першого контакту</span></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 NetForge. Створено для геймерів та ентузіастів.</p>
     </footer>
 
-<script src="assets/js/main.js"></script>
+    <a href="#contact" class="telegram-float" aria-label="Перейти до форми зв'язку">
+        <span>Telegram</span>
+    </a>
+
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

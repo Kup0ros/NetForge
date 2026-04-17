@@ -1,0 +1,127 @@
+@media (max-width: 1100px) {
+    .hero-shell,
+    .faq-layout,
+    .contact-container,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-panel {
+        justify-self: stretch;
+    }
+
+    .trust-grid,
+    .tech-grid,
+    .process-grid,
+    .pricing-table,
+    .cases-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 820px) {
+    .section {
+        padding: 90px 0;
+    }
+
+    .navbar {
+        padding: 16px 20px;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: calc(100% + 1px);
+        left: 0;
+        display: none;
+        width: 100%;
+        padding: 22px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(6, 10, 18, 0.96);
+    }
+
+    .nav-links.mobile-active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: auto;
+        padding-top: 116px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.45rem, 8.8vw, 3.7rem);
+    }
+
+    .trust-strip {
+        margin-top: -20px;
+    }
+
+    .trust-strip .container {
+        width: min(1120px, calc(100% - 40px));
+    }
+
+    .contact-container {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 580px) {
+    .container {
+        width: min(1200px, calc(100% - 24px));
+    }
+
+    .trust-strip .container {
+        width: min(1120px, calc(100% - 24px));
+    }
+
+    .trust-grid,
+    .tech-grid,
+    .process-grid,
+    .pricing-table,
+    .cases-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .btn-neon,
+    .btn-secondary,
+    .btn-outline {
+        width: 100%;
+    }
+
+    .status-chip {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .panel-card,
+    .price-card,
+    .case-info,
+    .tech-card,
+    .process-card {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .case-topline {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .telegram-float {
+        right: 14px;
+        bottom: 14px;
+        padding: 12px 16px;
+    }
+}
